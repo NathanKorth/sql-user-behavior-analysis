@@ -74,10 +74,6 @@ Dataset size:
 - `sql/` — SQL queries used for the analysis.
 - `README.md` — Project overview, findings, and recommendations.
 
-## Project Status
-
-**Completed:** Dataset creation, SQL analysis, user engagement analysis, and business insights.
-
 ## Limitations
 
 This project uses a small fictional dataset of 20 users and 56 events. The findings are descriptive examples and should not be treated as conclusions about a real product. A larger dataset and longer observation period would be needed to measure long-term retention and confirm these patterns.
